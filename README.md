@@ -150,7 +150,7 @@ What can be customized for your region:
 
 
 ================================================================================
-AGRISAKTHI - DIGITAL AGRICULTURE ECOSYSTEM
+AGRISAKTHI - Vivasayam in Tamil app DIGITAL AGRICULTURE ECOSYSTEM
 ================================================================================
 Mobile App Version : 16.0.22 (Build 22)
 Target / Compile   : Android SDK 36 (Android 16) | Min SDK 24
@@ -162,7 +162,7 @@ WhatsApp Support   : +91 99407 64680
 
 ABOUT AGRISAKTHI
 ----------------
-AgriSakthi is an all-in-one digital agriculture ecosystem empowering farmers,
+AgriSakthi vivasayam in tamil is an all-in-one digital agriculture ecosystem empowering farmers,
 agri-entrepreneurs, FPOs, buyers, and rural communities with real-time market
 prices, AI crop & livestock advisory, agriculture news, weather forecasts,
 food nutrition insights, B2B networking, farm calculators, eBooks, community Q&A,
